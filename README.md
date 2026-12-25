@@ -1,81 +1,86 @@
-<!-- Animated Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:161b22,100:1f6feb&height=210&section=header&text=Rahul%20%7C%20rahulynx&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%E2%80%A2%20Local%20GenAI%20%E2%80%A2%20Open-Source%20Builder&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=rahulynx&theme=aurora&mode=light&label=Rahul%20%7C%20rahulynx" />
+    <img src="https://www.gitskins.com/api/section/wordmark?username=rahulynx&theme=aurora&mode=dark&label=Rahul%20%7C%20rahulynx" width="100%" alt="Rahul — rahulynx" />
+  </picture>
 </div>
 
-<!-- Smooth Typing Animation -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&repeat=true&width=650&height=45&lines=Hi+there%2C+I'm+Rahul+%F0%9F%91%8B;Building+Fast%2C+Minimal+Web+Apps+with+Next.js+%26+Python;Integrating+Lightweight+Local+LLMs+into+Real+Products;Always+Learning.+Always+Shipping.+%F0%9F%9A%80" alt="Typing Animation" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=rahulynx&theme=aurora&mode=light" />
+    <img src="https://www.gitskins.com/api/section/hero?username=rahulynx&theme=aurora&mode=dark" width="100%" alt="Animated GitHub profile hero for Rahul" />
+  </picture>
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/rahulynx"><img src="https://img.shields.io/badge/GitHub-rahulynx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/rahulynx"><img src="https://img.shields.io/badge/LinkedIn-rahulynx-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=rahulynx&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="Profile views" />
+</p>
 
-<!-- Live Profile Badges -->
+<br />
+
+## About
+
+I am a Full-Stack and Generative AI developer focused on building fast, minimal web applications that are useful in the real world.
+
+- Building modern products with **Next.js, React, TypeScript, and Python**
+- Exploring local, open-source LLMs and practical AI integrations
+- Improving full-stack architecture, developer experience, and UI quality
+- MCA graduate · always learning · always shipping
+
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=rahulynx&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/rahulynx?tab=followers">
-    <img src="https://img.shields.io/github/followers/rahulynx?label=FOLLOWERS&style=for-the-badge&color=161b22&logo=github" alt="Followers" />
-  </a>
-  <a href="https://github.com/rahulynx?tab=repositories">
-    <img src="https://img.shields.io/github/stars/rahulynx?label=STARS&style=for-the-badge&color=161b22&logo=github" alt="Stars" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,python,java,tailwind,nodejs,html,css,git,github,vscode,linux&perline=7&theme=dark" width="72%" alt="Technology stack" />
 </div>
 
-<br/>
+<br />
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="Divider" />
+## GitHub at a glance
 
-### 👨‍💻 About Me
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=rahulynx&theme=aurora" width="100%" alt="Animated GitHub statistics" />
+</p>
 
-developer:
-  name: Rahul
-  handle: "@rahulynx"
-  role: Full-Stack & Generative AI Developer
-  education: Master of Computer Applications (MCA)
-  focus:
-    - Building clean, minimal, interactive web applications
-    - Running & integrating lightweight, open-source local AI models
-    - Modernising full-stack architectures with Next.js & Python
-  philosophy: "Simple UI, practical engineering, zero bloat."
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=rahulynx&theme=aurora" width="100%" alt="Animated language stack" />
+</p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="Divider" />
-🛠️ Tech Stack & Tools
-<div align="center">
-<a href="https://skillicons.dev">
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,python,java,tailwind,html,css,nodejs,git,github,vscode,linux&perline=7&theme=dark" alt="Tech Stack Icons" />
-</a>
-</div>
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="Divider" />
-📊 GitHub Analytics
-<div align="center">
-<img height="168em" src="https://github-readme-stats.vercel.app/api?username=rahulynx&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub Stats" />
-<img height="168em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulynx&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top Languages" />
-</div>
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=rahulynx&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
-</div>
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="Divider" />
-📈 Contribution Activity
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulynx&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="Divider" />
-🌐 Connect With Me
-<div align="center">
-<a href="https://github.com/rahulynx" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://linkedin.com/in/rahulynx" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:your.email@example.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-</div>
-<!-- Animated Wave Footer -->
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:161b22,100:1f6feb&height=110&section=footer" width="100%" alt="Footer Banner" />
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=rahulynx&theme=aurora&style=snake" width="100%" alt="Animated contribution graph" />
+</p>
 
+<br />
+
+## What I build
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/highlights?username=rahulynx&theme=aurora&items=Full-stack::Fast%20and%20accessible%20products|Generative%20AI::Practical%20local%20LLM%20integrations|Open%20source::Clean%20code%20and%20community%20building" width="100%" alt="Animated profile highlights" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=rahulynx&theme=aurora" width="100%" alt="Animated pinned projects" />
+</p>
+
+<br />
+
+## Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulynx&bg_color=0d1117&color=38bdf8&line=818cf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/system-scan?username=rahulynx&theme=aurora" width="100%" alt="Animated system scan" />
+</p>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/chess?username=rahulynx&theme=aurora" width="100%" alt="Animated automatic chess replay" />
+</p>
+
+<br />
+
+<p align="center">
+  <a href="https://github.com/rahulynx?tab=followers"><b>Follow me on GitHub</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/rahulynx?tab=repositories"><b>Explore my repositories</b></a>
+</p>
