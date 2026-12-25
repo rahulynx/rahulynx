@@ -1,86 +1,37 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/wordmark?username=rahulynx&theme=aurora&mode=light&label=Rahul%20%7C%20rahulynx" />
-    <img src="https://www.gitskins.com/api/section/wordmark?username=rahulynx&theme=aurora&mode=dark&label=Rahul%20%7C%20rahulynx" width="100%" alt="Rahul — rahulynx" />
-  </picture>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=rahulynx&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=rahulynx&mode=dark&v=2026-11-11" width="100%" alt="Rahulkumar Gupta's repositories as a metro map, one line per language" />
+</picture>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=rahulynx&theme=aurora&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=rahulynx&theme=aurora&mode=dark" width="100%" alt="Animated GitHub profile hero for Rahul" />
-  </picture>
-</div>
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<p align="center">
-  <a href="https://github.com/rahulynx"><img src="https://img.shields.io/badge/GitHub-rahulynx-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://linkedin.com/in/rahulynx"><img src="https://img.shields.io/badge/LinkedIn-rahulynx-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=rahulynx&label=Profile%20Views&color=38bdf8&style=for-the-badge" alt="Profile views" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=rahulynx&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=rahulynx&mode=dark&v=2026-11-11" width="100%" alt="About Rahulkumar Gupta: Currently Working | Improving skills" />
+</picture>
 
-<br />
+<a href="https://github.com/rahulynx/ScamTrap-AI"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=0&r=ScamTrap-AI&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=0&r=ScamTrap-AI&mode=dark&v=2026-11-11" width="49%" alt="ScamTrap-AI: ScamTrap AI turns scam messages into intelligence — detecting fraud and extracting UPI, bank, and phishing data automatically." /></picture></a> <a href="https://github.com/rahulynx/renthome"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=1&r=renthome&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=1&r=renthome&mode=dark&v=2026-11-11" width="49%" alt="renthome: RentHome is a modern, high-performance, fully asynchronous rental platform built with Django ASGI, Uvicorn, and Tailwind CSS, designed for seamless property listing, booking, and management" /></picture></a>
+<a href="https://github.com/rahulynx/async-fastapi-mysql-api"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=2&r=async-fastapi-mysql-api&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=2&r=async-fastapi-mysql-api&mode=dark&v=2026-11-11" width="49%" alt="async-fastapi-mysql-api: Asynchronous REST API built with FastAPI and MySQL for efficient user management." /></picture></a> <a href="https://github.com/rahulynx/dairy-shop-db-project"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=3&r=dairy-shop-db-project&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=rahulynx&i=3&r=dairy-shop-db-project&mode=dark&v=2026-11-11" width="49%" alt="dairy-shop-db-project: Dairy Shop Mini DB Project" /></picture></a>
 
-## About
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=rahulynx&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=rahulynx&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, CSS, JavaScript, Python, Ruby, Shell" />
+</picture>
 
-I am a Full-Stack and Generative AI developer focused on building fast, minimal web applications that are useful in the real world.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=rahulynx&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=rahulynx&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-- Building modern products with **Next.js, React, TypeScript, and Python**
-- Exploring local, open-source LLMs and practical AI integrations
-- Improving full-stack architecture, developer experience, and UI quality
-- MCA graduate · always learning · always shipping
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,python,java,tailwind,nodejs,html,css,git,github,vscode,linux&perline=7&theme=dark" width="72%" alt="Technology stack" />
-</div>
-
-<br />
-
-## GitHub at a glance
+## Start a conversation
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=rahulynx&theme=aurora" width="100%" alt="Animated GitHub statistics" />
+  <img src="https://www.gitskins.com/api/section/social?username=rahulynx&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F159034627%3Fu%3D0d73155f160896f09e98b0b3750145ed20981b60%26v%3D4" alt="rahulynx social visual" />
 </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=rahulynx&theme=aurora" width="100%" alt="Animated language stack" />
-</p>
+<a href="https://github.com/rahulynx">GitHub</a> · <a href="https://rahulynx.github.io/">Website</a>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=rahulynx&theme=aurora&style=snake" width="100%" alt="Animated contribution graph" />
-</p>
+<p align="center"><sub>Rahulkumar Gupta</sub></p>
 
-<br />
 
-## What I build
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/highlights?username=rahulynx&theme=aurora&items=Full-stack::Fast%20and%20accessible%20products|Generative%20AI::Practical%20local%20LLM%20integrations|Open%20source::Clean%20code%20and%20community%20building" width="100%" alt="Animated profile highlights" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=rahulynx&theme=aurora" width="100%" alt="Animated pinned projects" />
-</p>
-
-<br />
-
-## Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rahulynx&bg_color=0d1117&color=38bdf8&line=818cf8&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/system-scan?username=rahulynx&theme=aurora" width="100%" alt="Animated system scan" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/chess?username=rahulynx&theme=aurora" width="100%" alt="Animated automatic chess replay" />
-</p>
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/rahulynx?tab=followers"><b>Follow me on GitHub</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/rahulynx?tab=repositories"><b>Explore my repositories</b></a>
-</p>
